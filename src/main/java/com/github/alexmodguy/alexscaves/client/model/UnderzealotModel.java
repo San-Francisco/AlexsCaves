@@ -2,11 +2,11 @@ package com.github.alexmodguy.alexscaves.client.model;
 
 import com.github.alexmodguy.alexscaves.server.entity.living.UnderzealotEntity;
 import com.github.alexmodguy.alexscaves.server.misc.ACMath;
-import com.github.alexthe666.citadel.animation.IAnimatedEntity;
-import com.github.alexthe666.citadel.client.model.AdvancedEntityModel;
-import com.github.alexthe666.citadel.client.model.AdvancedModelBox;
-import com.github.alexthe666.citadel.client.model.ModelAnimator;
-import com.github.alexthe666.citadel.client.model.basic.BasicModelPart;
+import com.alexscaves.citadelshim.animation.IAnimatedEntity;
+import com.alexscaves.citadelshim.client.model.AdvancedEntityModel;
+import com.alexscaves.citadelshim.client.model.AdvancedModelBox;
+import com.alexscaves.citadelshim.client.model.ModelAnimator;
+import com.alexscaves.citadelshim.client.model.basic.BasicModelPart;
 import com.google.common.collect.ImmutableList;
 
 public class UnderzealotModel extends AdvancedEntityModel<UnderzealotEntity> {

@@ -4,7 +4,10 @@ public enum AnimationHandler {
     INSTANCE;
 
     public void updateAnimations(IAnimatedEntity entity) {
-        // no-op placeholder
+        Animation current = entity.getAnimation();
+        if (current != null && current != Animation.NONE) {
+            entity.setAnimationTick(entity.getAnimationTick() + 1);
+        }
     }
 
     public void playAnimation(IAnimatedEntity entity, Animation animation) {

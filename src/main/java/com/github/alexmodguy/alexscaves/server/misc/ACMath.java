@@ -1,6 +1,6 @@
 package com.github.alexmodguy.alexscaves.server.misc;
 
-import com.github.alexthe666.citadel.animation.Animation;
+import com.alexscaves.citadelshim.animation.Animation;
 import com.google.common.collect.Sets;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;

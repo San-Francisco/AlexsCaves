@@ -2,7 +2,7 @@ package com.github.alexmodguy.alexscaves.server.message;
 
 import com.github.alexmodguy.alexscaves.AlexsCaves;
 import com.github.alexmodguy.alexscaves.server.item.UpdatesStackTags;
-import com.github.alexthe666.citadel.server.message.PacketBufferUtils;
+import com.alexscaves.citadelshim.server.message.PacketBufferUtils;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
