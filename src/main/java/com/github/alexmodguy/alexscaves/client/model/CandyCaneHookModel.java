@@ -1,9 +1,9 @@
 package com.github.alexmodguy.alexscaves.client.model;
 
 import com.github.alexmodguy.alexscaves.server.entity.item.CandyCaneHookEntity;
-import com.github.alexthe666.citadel.client.model.AdvancedEntityModel;
-import com.github.alexthe666.citadel.client.model.AdvancedModelBox;
-import com.github.alexthe666.citadel.client.model.basic.BasicModelPart;
+import com.alexscaves.citadelshim.client.model.AdvancedEntityModel;
+import com.alexscaves.citadelshim.client.model.AdvancedModelBox;
+import com.alexscaves.citadelshim.client.model.basic.BasicModelPart;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.world.entity.Entity;
 

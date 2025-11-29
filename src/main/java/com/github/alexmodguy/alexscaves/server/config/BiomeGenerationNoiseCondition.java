@@ -2,7 +2,7 @@ package com.github.alexmodguy.alexscaves.server.config;
 
 import com.github.alexmodguy.alexscaves.server.level.biome.ACBiomeRarity;
 import com.github.alexmodguy.alexscaves.server.misc.VoronoiGenerator;
-import com.github.alexthe666.citadel.server.event.EventReplaceBiome;
+import com.alexscaves.citadelshim.server.event.EventReplaceBiome;
 import net.minecraft.core.QuartPos;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.Level;

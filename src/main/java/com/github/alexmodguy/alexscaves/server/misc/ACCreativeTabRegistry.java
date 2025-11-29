@@ -1,6 +1,7 @@
 package com.github.alexmodguy.alexscaves.server.misc;
 
 import com.github.alexmodguy.alexscaves.AlexsCaves;
+import com.github.alexmodguy.alexscaves.registry.ACCreativeTabs;
 import com.github.alexmodguy.alexscaves.server.block.ACBlockRegistry;
 import com.github.alexmodguy.alexscaves.server.enchantment.ACEnchantmentRegistry;
 import com.github.alexmodguy.alexscaves.server.item.ACItemRegistry;
@@ -9,19 +10,19 @@ import com.github.alexmodguy.alexscaves.server.item.CaveMapItem;
 import com.github.alexmodguy.alexscaves.server.item.CustomTabBehavior;
 import com.github.alexmodguy.alexscaves.server.level.biome.ACBiomeRegistry;
 import com.github.alexmodguy.alexscaves.server.potion.ACEffectRegistry;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.registries.RegistryObject;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.RegistryObject;
 
 public class ACCreativeTabRegistry {
 
-    public static final DeferredRegister<CreativeModeTab> DEF_REG = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, AlexsCaves.MODID);
+    public static final DeferredRegister<CreativeModeTab> DEF_REG = ACCreativeTabs.TABS;
 
     public static final RegistryObject<CreativeModeTab> MAGNETIC_CAVES = DEF_REG.register("magnetic_caves", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.alexscaves.magnetic_caves"))
@@ -644,7 +645,7 @@ public class ACCreativeTabRegistry {
                 add(output, ACBlockRegistry.FROSTED_GINGERBREAD_BRICK_SLAB.get());
                 add(output, ACBlockRegistry.FROSTED_GINGERBREAD_BRICK_WALL.get());
                 add(output, ACBlockRegistry.CONFECTION_OVEN.get());
-                ForgeRegistries.POTIONS.getValues().stream().filter(potion -> !potion.getEffects().isEmpty() && !potion.hasInstantEffects()).forEach(potion -> output.accept(ACEffectRegistry.createJellybean(potion)));
+                BuiltInRegistries.POTION.stream().filter(potion -> !potion.getEffects().isEmpty() && !potion.hasInstantEffects()).forEach(potion -> output.accept(ACEffectRegistry.createJellybean(potion)));
                 output.accept(ACEffectRegistry.createPotion(ACEffectRegistry.SUGAR_RUSH_POTION.get()));
                 output.accept(ACEffectRegistry.createPotion(ACEffectRegistry.LONG_SUGAR_RUSH_POTION.get()));
                 output.accept(ACEffectRegistry.createSplashPotion(ACEffectRegistry.SUGAR_RUSH_POTION.get()));
@@ -657,6 +658,9 @@ public class ACCreativeTabRegistry {
             })
             .build());
 
+
+    public static void bootstrap() {
+    }
 
     private static void add(CreativeModeTab.Output tab, ItemLike itemLike) {
         if (itemLike instanceof CustomTabBehavior customTabBehavior) {

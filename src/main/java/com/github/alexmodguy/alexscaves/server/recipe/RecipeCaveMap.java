@@ -3,7 +3,7 @@ package com.github.alexmodguy.alexscaves.server.recipe;
 import com.github.alexmodguy.alexscaves.server.item.ACItemRegistry;
 import com.github.alexmodguy.alexscaves.server.item.CaveInfoItem;
 import com.github.alexmodguy.alexscaves.server.item.CaveMapItem;
-import com.github.alexthe666.citadel.recipe.SpecialRecipeInGuideBook;
+import com.alexscaves.citadelshim.recipe.SpecialRecipeInGuideBook;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.resources.ResourceKey;
